@@ -1,0 +1,28 @@
+{
+  "nome": "festa-sem-estampido",
+  "tipo_interface": "Jogos",
+  "secoes": [
+    "noite",
+    "formulario",
+    "jogo-cenas",
+    "veredito"
+  ],
+  "header_nav": "topo-noite",
+  "cards": {
+    "geometria": "cena-arredondada",
+    "raio": "22px",
+    "sombra": "profunda",
+    "colunas": 1
+  },
+  "tipografia": {
+    "display": "Georgia",
+    "corpo": "Trebuchet",
+    "escala": "1.35"
+  },
+  "espacamento": {
+    "ritmo": "22px",
+    "container": "1160px"
+  },
+  "grafico": "placar",
+  "rolagem": "jogo-sequencial"
+}

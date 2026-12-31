@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festa sem Estampido: Jogo de uma noite de festa: decida onde ficar, o que fechar e quando denunciar para proteger pet, idoso e pessoa com TEA do estampido.</title>
+<meta name="description" content="Jogo de uma noite de festa: decida onde ficar, o que fechar e quando denunciar para proteger pet, idoso e pessoa com TEA do estampido.">
+<meta name="theme-color" content="#fbbf24">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Festa sem Estampido">
+<meta property="og:description" content="Jogo de uma noite de festa: decida onde ficar, o que fechar e quando denunciar para proteger pet, idoso e pessoa com TEA do estampido.">
+<meta property="og:url" content="https://manoelvictord.github.io/festa-sem-estampido/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://manoelvictord.github.io/festa-sem-estampido/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Festa sem Estampido","url":"https://manoelvictord.github.io/festa-sem-estampido/","description":"Jogo de uma noite de festa: decida onde ficar, o que fechar e quando denunciar para proteger pet, idoso e pessoa com TEA do estampido.","inLanguage":"pt-BR","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'">
+<link rel="manifest" href="public/manifest.webmanifest">
+<link rel="icon" href="public/icons/icon-192.png">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body class="layout-noite">
+<a class="pular" href="#ferramenta">Pular para a ferramenta</a>
+<header class="topo">
+<p class="selo">Jogos · IA Aplicada · Cybersecurity · 100% local</p>
+<h1>Festa sem Estampido</h1>
+<p class="sub">Na hora do estampido ninguém sabe o que fazer primeiro. Treine a noite inteira antes da festa, decisão por decisão.</p>
+<p class="caso"><strong>Caso que motiva a ferramenta:</strong> Prefeituras e estados reforçaram em dezembro/2026 a proibição de fogos com estampido, como SP pela Lei 17.389/2021, SC pela Lei 19.764/2026 e TO pela Lei 4.133/2023, para proteger animais, idosos e pessoas com TEA (Prefeituras de Vinhedo, Joinville e Colombo; Defensoria TO, 15 a 18/12/2026). Confira a fonte original antes de agir.</p>
+</header>
+<main id="ferramenta" class="coluna">
+<section class="bloco" aria-labelledby="titulo-entrada">
+<h2 id="titulo-entrada">Confira antes de decidir</h2>
+<p class="ajuda">Tudo roda nesta página, sem conta, sem envio e sem senha. A política de segurança da página bloqueia qualquer conexão de rede.</p>
+<div class="exemplos" role="group" aria-label="Exemplos prontos">
+<button type="button" data-exemplo="risco">Exemplo de risco</button>
+<button type="button" data-exemplo="seguro">Exemplo seguro</button>
+</div>
+<form id="formulario" novalidate>
+<div class="grade-campos">
+<div class="campo"><label for="personagem">Quem você protege na festa</label><select id="personagem"><option value="pet">pet</option><option value="idoso">idoso</option><option value="pessoa com TEA">pessoa com TEA</option><option value="todos na casa">todos na casa</option></select></div>
+<div class="campo"><label for="local">Onde a festa acontece</label><select id="local"><option value="casa com quintal">casa com quintal</option><option value="apartamento">apartamento</option><option value="condominio">condominio</option><option value="rua da vizinhanca">rua da vizinhanca</option></select></div>
+<div class="campo"><label for="lei">Você sabe se o estampido é proibido aí</label><select id="lei"><option value="sim, e proibido">sim, e proibido</option><option value="nao sei">nao sei</option><option value="aqui e permitido">aqui e permitido</option></select></div>
+<div class="campo"><label for="plano">Plano para a meia-noite</label><select id="plano"><option value="quarto fechado com companhia">quarto fechado com companhia</option><option value="quintal aberto">quintal aberto</option><option value="sozinho em casa">sozinho em casa</option><option value="perto da janela">perto da janela</option></select></div>
+</div>
+<div class="acoes"><button type="submit" id="analisar" class="primario">Analisar agora</button><button type="button" id="limpar">Limpar resultado</button></div>
+</form>
+<p id="estado" class="estado" role="status" aria-live="polite">Estado: aguardando análise. Nenhum dado foi enviado a lugar algum.</p>
+</section>
+<section class="bloco" aria-labelledby="titulo-jogo"><h2 id="titulo-jogo">Jogue a noite de festa</h2><p class="ajuda">Seis cenas, três decisões em cada uma. O placar e a patente aparecem ao fim, com explicação de cada escolha.</p><div id="jogo"></div><p id="jogo-placar" class="estado" role="status" aria-live="polite">Placar: 0 pontos, cena 1 de 6.</p><button type="button" id="jogo-reiniciar">Reiniciar a noite</button></section>
+<section class="bloco" aria-labelledby="titulo-resultado" id="resultado">
+<h2 id="titulo-resultado">Veredito, achados e roteiro</h2>
+<div id="vazio" class="vazio"><p><strong>Nenhuma análise ainda.</strong></p><p>Use um exemplo pronto ou preencha os campos. O resultado mostra nota, itens conferidos, achados por severidade e roteiro na ordem de execução.</p></div>
+<div id="painel" hidden>
+<div class="nota-linha"><div class="nota" aria-label="Nota da análise"><span id="nota-numero">-</span><small>/100</small></div>
+<div><p id="classificacao" class="classificacao"></p><p id="resumo" class="resumo"></p><div class="barra" aria-hidden="true"><span id="barra-preenchida"></span></div></div></div>
+<h3>Itens conferidos</h3><ul id="inventario" class="manifesto"></ul>
+<h3>Achados</h3><ul id="achados" class="achados"></ul>
+<h3>Roteiro</h3><p class="ajuda">Marque cada passo ao concluir. O progresso fica só nesta página.</p>
+<ol id="roteiro" class="roteiro"></ol><p id="progresso" class="progresso" role="status"></p>
+<div class="acoes"><button type="button" id="baixar" class="primario">Baixar relatório em Markdown</button><button type="button" id="copiar">Copiar relatório</button></div>
+</div>
+</section>
+<footer class="rodape">
+<p><strong>Limite honesto:</strong> regra local classifica sinais dos dados informados e do recorte da fonte declarada. Não substitui orientação profissional, fiscalização ou conferência na fonte original. O que a fonte não publica aparece como não publicado, nunca como zero inventado.</p>
+<p>Festa sem Estampido · projeto de portfólio de Manoel Victor Duarte · <a href="https://github.com/ManoelVictorD/festa-sem-estampido">código no GitHub</a></p>
+</footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Festa sem Estampido
+
+Jogo de uma noite de festa: decida onde ficar, o que fechar e quando denunciar para proteger pet, idoso e pessoa com TEA do estampido.
+
+Fonte do caso: Prefeituras de Vinhedo, Joinville e Colombo e Defensoria TO, 15 a 18/12/2026; análise de mercado de 22/12/2026. Demonstração: https://manoelvictord.github.io/festa-sem-estampido/ Código: https://github.com/ManoelVictorD/festa-sem-estampido
